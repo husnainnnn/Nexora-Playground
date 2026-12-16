@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+
+  /* Nexora palette, taken from the logo: deep navy, blue, teal.
+     Solid colours only. */
+  --color-nexora-50: #eff6fb;
+  --color-nexora-100: #dcecf7;
+  --color-nexora-200: #b9d7ee;
+  --color-nexora-300: #8abce0;
+  --color-nexora-400: #559ccf;
+  --color-nexora-500: #2f7fb8;
+  --color-nexora-600: #1d659a;
+  --color-nexora-700: #18517c;
+  --color-nexora-800: #123d5e;
+  --color-nexora-900: #0b2a44;
+  --color-nexora-teal: #0e7c86;
+  --color-nexora-teal-dark: #0a5f67;
+}
+
+:root {
+  --background: #ffffff;
+  --foreground: #1e293b;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+}
+
+/* ---- Tasteful motion: fade-up on mount, chat typing dots ---- */
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: fade-up 0.45s ease-out both;
+}
+
+@keyframes typing-dot {
+  0%,
+  60%,
+  100% {
+    transform: translateY(0);
+    opacity: 0.4;
+  }
+  30% {
+    transform: translateY(-3px);
+    opacity: 1;
+  }
+}
+
+.typing-dot {
+  animation: typing-dot 1.1s ease-in-out infinite;
+}
+.typing-dot:nth-child(2) {
+  animation-delay: 0.15s;
+}
+.typing-dot:nth-child(3) {
+  animation-delay: 0.3s;
+}
