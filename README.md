@@ -1,0 +1,54 @@
+# Nexora Agent Playground
+
+A public, day-by-day replica of **Nexora** — a multi-tenant AI
+micro-agent platform for businesses. A SuperAgent orchestrator routes
+work to specialised department micro-agents (Marketing, Sales,
+Operations), and a human approves every critical outbound action
+before it goes out (UC-10).
+
+This playground is a front-end demo: everything runs in the browser on
+seeded demo data. No API keys, no backend, no real business data.
+
+## What's live
+
+- **Landing page** — what Nexora is, the three departments, and how the
+  SuperAgent + human-approval flow works.
+- **Knowledge Base chat demo** (`/knowledge-base/`, also under
+  Operations → Knowledge Agent) — ask questions about a fictional demo
+  business, Cedar & Co. Furniture. Answers come from seeded demo
+  documents with source citations, mirroring the real Knowledge Base
+  agent's cited-answer behaviour.
+- **Platform shell** (`/dashboard/` and the sidebar sections) — the
+  full platform navigation: Dashboard (SuperAgent), Marketing
+  (Lead/Content/Campaign), Sales (Proposal/Inbox), Operations
+  (Meeting/Knowledge), Approvals, Channels, Analytics and Settings.
+  Sections fill in one per day; unfinished ones show a "coming in the
+  playground" state.
+
+## Run locally
+
+```bash
+npm install
+npm run dev
+```
+
+Then open http://localhost:3000.
+
+Production build (static export, as deployed to GitHub Pages):
+
+```bash
+npm run build
+```
+
+## Tech
+
+- Next.js (App Router) + TypeScript + Tailwind CSS
+- Static export (`output: "export"`), deployed to GitHub Pages under
+  `/Nexora-Playground/` via the workflow in `.github/workflows/`
+- Demo data only — see `src/lib/knowledge.ts` for the seeded documents
+
+## About Nexora
+
+Nexora is a final-year project at FAST NUCES, Chiniot-Faisalabad
+Campus, by Husnain Sattar, Rana Umer Hassan and Abdul Moeed,
+supervised by Dr Ch. Usman Ghous.
