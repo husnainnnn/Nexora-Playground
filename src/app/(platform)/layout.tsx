@@ -3,6 +3,8 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { normalizePathname } from "@/lib/paths";
+import TenantSwitcher from "@/components/TenantSwitcher";
+import { useTenant } from "@/components/TenantProvider";
 
 interface NavItem {
   href: string;
@@ -67,17 +69,15 @@ export default function PlatformLayout({
   children: React.ReactNode;
 }) {
   const pathname = normalize(usePathname() ?? "/");
+  const { tenant, user } = useTenant();
 
   return (
     <div className="mx-auto flex w-full max-w-6xl flex-col gap-6 px-4 py-6 sm:px-6 lg:flex-row">
       <aside className="shrink-0 lg:w-60">
         <div className="rounded-xl border border-slate-200 bg-white p-3">
-          <p className="px-2 pb-2 text-xs font-semibold tracking-wide text-slate-400 uppercase">
-            Demo workspace
-          </p>
-          <p className="px-2 pb-3 text-sm font-semibold text-nexora-900">
-            Cedar &amp; Co. Furniture
-          </p>
+          <div className="pb-4">
+            <TenantSwitcher />
+          </div>
           <nav aria-label="Nexora platform" className="space-y-4">
             {NAV.map((group) => (
               <div key={group.heading}>
@@ -120,7 +120,47 @@ export default function PlatformLayout({
           </nav>
         </div>
       </aside>
-      <div className="min-w-0 flex-1">{children}</div>
+      <div className="min-w-0 flex-1">
+        <div className="mb-6 rounded-xl border border-slate-200 bg-white px-5 py-4">
+          <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
+            <p className="text-base font-semibold text-nexora-900">
+              {tenant.name}
+            </p>
+            <p className="text-xs font-medium text-slate-500">
+              {tenant.industry} · {tenant.plan} plan · {tenant.members}{" "}
+              {tenant.members === 1 ? "member" : "members"} · your role:{" "}
+              {tenant.role}
+            </p>
+          </div>
+          <p className="mt-1.5 text-sm leading-relaxed text-slate-600">
+            {user
+              ? `Signed in as ${user.name}. `
+              : "You are browsing as a guest. "}
+            Agents on: {tenant.agents.join(", ")}. Channels connected:{" "}
+            {tenant.channels.join(", ")}. Switch workspace in the sidebar
+            to see another business&apos;s setup — each tenant is isolated.
+          </p>
+          {!user && (
+            <p className="mt-2 text-sm">
+              <Link
+                href="/login/"
+                className="font-semibold text-nexora-700 hover:text-nexora-800"
+              >
+                Sign in with the demo account
+              </Link>{" "}
+              <span className="text-slate-500">or</span>{" "}
+              <Link
+                href="/signup/"
+                className="font-semibold text-nexora-700 hover:text-nexora-800"
+              >
+                create your own workspace
+              </Link>
+              <span className="text-slate-500">.</span>
+            </p>
+          )}
+        </div>
+        {children}
+      </div>
     </div>
   );
 }
