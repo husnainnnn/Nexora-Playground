@@ -18,6 +18,13 @@ seeded demo data. No API keys, no backend, no real business data.
   business, Cedar & Co. Furniture. Answers come from seeded demo
   documents with source citations, mirroring the real Knowledge Base
   agent's cited-answer behaviour.
+- **Sign-in, sign-up and tenant workspaces** (`/login/`, `/signup/`) —
+  demo-account sign-in with the platform's password rules and
+  5-attempt / 30-second lock, workspace creation, and a sidebar
+  workspace switcher across three seeded fictional businesses (Cedar &
+  Co. Furniture, Bloom Dental Studio, Atlas Fitness Club), each with
+  its own plan, role, agents and channels. State persists in
+  `localStorage`; nothing leaves the browser.
 - **Platform shell** (`/dashboard/` and the sidebar sections) — the
   full platform navigation: Dashboard (SuperAgent), Marketing
   (Lead/Content/Campaign), Sales (Proposal/Inbox), Operations
