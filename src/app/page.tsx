@@ -94,6 +94,23 @@ export default function HomePage() {
               Open the platform replica
             </Link>
           </div>
+          <p className="animate-fade-up mt-5 text-sm text-slate-600">
+            New on Day 2:{" "}
+            <Link
+              href="/login/"
+              className="font-semibold text-nexora-700 underline underline-offset-2 hover:text-nexora-800"
+            >
+              sign in with the demo account
+            </Link>{" "}
+            or{" "}
+            <Link
+              href="/signup/"
+              className="font-semibold text-nexora-700 underline underline-offset-2 hover:text-nexora-800"
+            >
+              create a business workspace
+            </Link>
+            , then switch between tenant workspaces inside the platform.
+          </p>
         </div>
       </section>
 
