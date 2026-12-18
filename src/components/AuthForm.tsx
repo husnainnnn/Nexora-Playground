@@ -300,7 +300,7 @@ export function SignupForm() {
             value={name}
             onChange={(event) => setName(event.target.value)}
             autoComplete="name"
-            placeholder="e.g. Ayesha Khan"
+            placeholder="e.g. Husnain Sattar"
             className={`${inputClass} mt-1.5`}
           />
           {errors.name && <p className={errorClass}>{errors.name}</p>}
