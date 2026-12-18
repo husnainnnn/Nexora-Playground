@@ -23,7 +23,7 @@ interface NavGroup {
 const NAV: NavGroup[] = [
   {
     heading: "Platform",
-    items: [{ href: "/dashboard/", label: "Dashboard (SuperAgent)" }],
+    items: [{ href: "/dashboard/", label: "Dashboard (SuperAgent)", live: true }],
   },
   {
     heading: "Marketing",
