@@ -25,12 +25,18 @@ seeded demo data. No API keys, no backend, no real business data.
   Co. Furniture, Bloom Dental Studio, Atlas Fitness Club), each with
   its own plan, role, agents and channels. State persists in
   `localStorage`; nothing leaves the browser.
-- **Platform shell** (`/dashboard/` and the sidebar sections) — the
-  full platform navigation: Dashboard (SuperAgent), Marketing
-  (Lead/Content/Campaign), Sales (Proposal/Inbox), Operations
-  (Meeting/Knowledge), Approvals, Channels, Analytics and Settings.
-  Sections fill in one per day; unfinished ones show a "coming in the
-  playground" state.
+- **SuperAgent dashboard** (`/dashboard/`) — the orchestrator view: type
+  a request and watch it get classified and routed to one of the seven
+  micro-agents, with matched keywords, routing confidence, runner-up,
+  and the UC-10 approval gate explained. Includes a per-workspace agent
+  map (Marketing / Sales / Operations, agents on or off by plan) and an
+  activity feed filterable by department; requests you route are kept
+  in `localStorage` per tenant.
+- **Platform shell** (the sidebar sections) — the full platform
+  navigation: Dashboard (SuperAgent), Marketing (Lead/Content/Campaign),
+  Sales (Proposal/Inbox), Operations (Meeting/Knowledge), Approvals,
+  Channels, Analytics and Settings. Sections fill in one per day;
+  unfinished ones show a "coming in the playground" state.
 
 ## Run locally
 
