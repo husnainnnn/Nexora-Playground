@@ -7,7 +7,7 @@
 // seeded demo account. Nothing typed here is sent anywhere.
 
 export const DEMO_ACCOUNT = {
-  name: "Ayesha Khan",
+  name: "Husnain Sattar",
   email: "demo@cedarandco.example",
   password: "nexora2026",
 };
