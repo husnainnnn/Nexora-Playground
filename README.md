@@ -32,8 +32,16 @@ seeded demo data. No API keys, no backend, no real business data.
   map (Marketing / Sales / Operations, agents on or off by plan) and an
   activity feed filterable by department; requests you route are kept
   in `localStorage` per tenant.
+- **Marketing Lead Agent** (`/marketing/leads/`) — enquiries from
+  WhatsApp, Instagram, Messenger and Email scored on fit and recent
+  activity, ranked who to contact first (Hot / Warm / Cold), with the
+  points behind every score shown signal by signal. Filter by grade,
+  change a lead's status, or add a lead and tick what you know about
+  them to watch the agent score it live. Each workspace has its own
+  pipeline; changes persist in `localStorage`. Workspaces without the
+  Lead agent on their plan see it as a preview.
 - **Platform shell** (the sidebar sections) — the full platform
-  navigation: Dashboard (SuperAgent), Marketing (Lead/Content/Campaign),
+  navigation: Dashboard (SuperAgent), Marketing (Lead live; Content/Campaign coming),
   Sales (Proposal/Inbox), Operations (Meeting/Knowledge), Approvals,
   Channels, Analytics and Settings. Sections fill in one per day;
   unfinished ones show a "coming in the playground" state.
