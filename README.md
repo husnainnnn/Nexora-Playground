@@ -40,8 +40,18 @@ seeded demo data. No API keys, no backend, no real business data.
   them to watch the agent score it live. Each workspace has its own
   pipeline; changes persist in `localStorage`. Workspaces without the
   Lead agent on their plan see it as a preview.
+- **Marketing Content Agent** (`/marketing/content/`) — a saved brand
+  voice per workspace (audience, traits, words to use and avoid,
+  sign-off) and a post generator: pick a topic, channel (Instagram,
+  WhatsApp, Messenger, Email), goal and call to action, and the agent
+  writes three variants (Direct, Story, Question) formatted for that
+  channel, each with live brand checks. Edit, copy, save to the draft
+  library, or send for UC-10 approval — nothing is published until a
+  human approves it. Drafts and status changes persist in
+  `localStorage` per tenant; workspaces without the Content agent on
+  their plan see it as a preview.
 - **Platform shell** (the sidebar sections) — the full platform
-  navigation: Dashboard (SuperAgent), Marketing (Lead live; Content/Campaign coming),
+  navigation: Dashboard (SuperAgent), Marketing (Lead + Content live; Campaign coming),
   Sales (Proposal/Inbox), Operations (Meeting/Knowledge), Approvals,
   Channels, Analytics and Settings. Sections fill in one per day;
   unfinished ones show a "coming in the playground" state.
