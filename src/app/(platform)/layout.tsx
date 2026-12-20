@@ -29,7 +29,7 @@ const NAV: NavGroup[] = [
     heading: "Marketing",
     items: [
       { href: "/marketing/leads/", label: "Lead Agent", live: true },
-      { href: "/marketing/content/", label: "Content Agent" },
+      { href: "/marketing/content/", label: "Content Agent", live: true },
       { href: "/marketing/campaigns/", label: "Campaign Agent" },
     ],
   },
