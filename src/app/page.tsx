@@ -37,7 +37,7 @@ const DEPARTMENTS = [
     name: "Marketing",
     agents: "Lead · Content · Campaign",
     text: "Agents that find leads, draft content in your brand voice and plan campaigns across your channels.",
-    status: "Lead Agent live now",
+    status: "Lead + Content Agents live",
   },
   {
     icon: <HandshakeIcon />,
@@ -95,15 +95,23 @@ export default function HomePage() {
             </Link>
           </div>
           <p className="animate-fade-up mt-5 text-sm text-slate-600">
-            New on Day 4: the{" "}
+            New on Day 5: the{" "}
+            <Link
+              href="/marketing/content/"
+              className="font-semibold text-nexora-700 underline underline-offset-2 hover:text-nexora-800"
+            >
+              Marketing Content Agent
+            </Link>{" "}
+            — posts drafted in each workspace&apos;s saved brand voice,
+            three variants per topic, checked and sent for UC-10 approval
+            before anything is published. Day 4 added the{" "}
             <Link
               href="/marketing/leads/"
               className="font-semibold text-nexora-700 underline underline-offset-2 hover:text-nexora-800"
             >
-              Marketing Lead Agent
-            </Link>{" "}
-            — a scored, ranked lead pipeline for each workspace, with the
-            points behind every score shown. Day 3 added the{" "}
+              Lead Agent
+            </Link>
+            , and Day 3 added the{" "}
             <Link
               href="/dashboard/"
               className="font-semibold text-nexora-700 underline underline-offset-2 hover:text-nexora-800"
