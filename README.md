@@ -50,8 +50,20 @@ seeded demo data. No API keys, no backend, no real business data.
   human approves it. Drafts and status changes persist in
   `localStorage` per tenant; workspaces without the Content agent on
   their plan see it as a preview.
+- **Marketing Campaign Agent** (`/marketing/campaigns/`) — a goal
+  turned into a day-by-day plan: pick an audience, channels (WhatsApp,
+  Instagram, Messenger, Email), duration and start, and the agent
+  spreads the touches over the run at the times each channel tends to
+  get read, ending with a follow-up, with plan checks (connected
+  channels, spacing, UC-10) and a demo reach estimate. Save as a draft
+  or send for UC-10 approval — nothing is scheduled until a human
+  approves. Includes an upcoming-touches list and a campaign board
+  (Draft / Waiting approval / Scheduled / Paused) with the full
+  schedule per campaign; changes persist in `localStorage` per tenant.
+  Workspaces without the Campaign agent on their plan see it as a
+  preview.
 - **Platform shell** (the sidebar sections) — the full platform
-  navigation: Dashboard (SuperAgent), Marketing (Lead + Content live; Campaign coming),
+  navigation: Dashboard (SuperAgent), Marketing (Lead, Content and Campaign live),
   Sales (Proposal/Inbox), Operations (Meeting/Knowledge), Approvals,
   Channels, Analytics and Settings. Sections fill in one per day;
   unfinished ones show a "coming in the playground" state.
