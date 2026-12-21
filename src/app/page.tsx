@@ -37,7 +37,7 @@ const DEPARTMENTS = [
     name: "Marketing",
     agents: "Lead · Content · Campaign",
     text: "Agents that find leads, draft content in your brand voice and plan campaigns across your channels.",
-    status: "Lead + Content Agents live",
+    status: "All three Marketing Agents live",
   },
   {
     icon: <HandshakeIcon />,
@@ -95,16 +95,23 @@ export default function HomePage() {
             </Link>
           </div>
           <p className="animate-fade-up mt-5 text-sm text-slate-600">
-            New on Day 5: the{" "}
+            New on Day 6: the{" "}
+            <Link
+              href="/marketing/campaigns/"
+              className="font-semibold text-nexora-700 underline underline-offset-2 hover:text-nexora-800"
+            >
+              Marketing Campaign Agent
+            </Link>{" "}
+            — a goal turned into a day-by-day plan across the connected
+            channels, with plan checks and UC-10 approval before anything
+            is scheduled. Day 5 added the{" "}
             <Link
               href="/marketing/content/"
               className="font-semibold text-nexora-700 underline underline-offset-2 hover:text-nexora-800"
             >
-              Marketing Content Agent
-            </Link>{" "}
-            — posts drafted in each workspace&apos;s saved brand voice,
-            three variants per topic, checked and sent for UC-10 approval
-            before anything is published. Day 4 added the{" "}
+              Content Agent
+            </Link>
+            , Day 4 added the{" "}
             <Link
               href="/marketing/leads/"
               className="font-semibold text-nexora-700 underline underline-offset-2 hover:text-nexora-800"
