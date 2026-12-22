@@ -62,9 +62,21 @@ seeded demo data. No API keys, no backend, no real business data.
   schedule per campaign; changes persist in `localStorage` per tenant.
   Workspaces without the Campaign agent on their plan see it as a
   preview.
+- **Sales Proposal Agent** (`/sales/proposals/`) — a tailored proposal
+  built from the workspace's own catalogue and prices: pick a client,
+  add line items with quantities, set a discount, timeline and how long
+  the prices are held, and the agent writes the proposal with subtotal,
+  discount and total in the open, plus checks (named client, catalogue
+  pricing, discount within policy, offer window, UC-10). Save as a
+  draft, copy the proposal text, or send for UC-10 approval — nothing
+  is sent to the customer until a human approves. Includes a proposal
+  board (Draft / Waiting approval / Sent / Accepted) with the full text
+  per proposal; changes persist in `localStorage` per tenant.
+  Workspaces without the Proposal agent on their plan see it as a
+  preview.
 - **Platform shell** (the sidebar sections) — the full platform
   navigation: Dashboard (SuperAgent), Marketing (Lead, Content and Campaign live),
-  Sales (Proposal/Inbox), Operations (Meeting/Knowledge), Approvals,
+  Sales (Proposal live, Inbox coming), Operations (Meeting/Knowledge), Approvals,
   Channels, Analytics and Settings. Sections fill in one per day;
   unfinished ones show a "coming in the playground" state.
 
