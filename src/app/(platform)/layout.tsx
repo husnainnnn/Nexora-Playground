@@ -36,7 +36,7 @@ const NAV: NavGroup[] = [
   {
     heading: "Sales",
     items: [
-      { href: "/sales/proposals/", label: "Proposal Agent" },
+      { href: "/sales/proposals/", label: "Proposal Agent", live: true },
       { href: "/sales/inbox/", label: "Inbox Agent" },
     ],
   },
