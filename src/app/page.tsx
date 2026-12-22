@@ -44,7 +44,7 @@ const DEPARTMENTS = [
     name: "Sales",
     agents: "Proposal · Inbox",
     text: "Agents that build proposals and keep every customer conversation in one inbox, with drafts ready to approve.",
-    status: "Coming in the playground",
+    status: "Proposal Agent live now",
   },
   {
     icon: <CogIcon />,
@@ -95,16 +95,23 @@ export default function HomePage() {
             </Link>
           </div>
           <p className="animate-fade-up mt-5 text-sm text-slate-600">
-            New on Day 6: the{" "}
+            New on Day 7: the{" "}
+            <Link
+              href="/sales/proposals/"
+              className="font-semibold text-nexora-700 underline underline-offset-2 hover:text-nexora-800"
+            >
+              Sales Proposal Agent
+            </Link>{" "}
+            — a proposal built from the business&apos;s own catalogue and
+            prices, with totals in the open and UC-10 approval before it
+            is sent. Day 6 added the{" "}
             <Link
               href="/marketing/campaigns/"
               className="font-semibold text-nexora-700 underline underline-offset-2 hover:text-nexora-800"
             >
-              Marketing Campaign Agent
-            </Link>{" "}
-            — a goal turned into a day-by-day plan across the connected
-            channels, with plan checks and UC-10 approval before anything
-            is scheduled. Day 5 added the{" "}
+              Campaign Agent
+            </Link>
+            , Day 5 added the{" "}
             <Link
               href="/marketing/content/"
               className="font-semibold text-nexora-700 underline underline-offset-2 hover:text-nexora-800"
