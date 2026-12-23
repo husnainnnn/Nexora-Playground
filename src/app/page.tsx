@@ -44,7 +44,7 @@ const DEPARTMENTS = [
     name: "Sales",
     agents: "Proposal · Inbox",
     text: "Agents that build proposals and keep every customer conversation in one inbox, with drafts ready to approve.",
-    status: "Proposal Agent live now",
+    status: "Both Sales Agents live",
   },
   {
     icon: <CogIcon />,
@@ -95,16 +95,23 @@ export default function HomePage() {
             </Link>
           </div>
           <p className="animate-fade-up mt-5 text-sm text-slate-600">
-            New on Day 7: the{" "}
+            New on Day 8: the{" "}
+            <Link
+              href="/sales/inbox/"
+              className="font-semibold text-nexora-700 underline underline-offset-2 hover:text-nexora-800"
+            >
+              Sales Inbox Agent
+            </Link>{" "}
+            — WhatsApp, Instagram, Messenger and Email in one unified
+            inbox, every message read for intent and priority, with a
+            reply draft waiting for UC-10 approval. Day 7 added the{" "}
             <Link
               href="/sales/proposals/"
               className="font-semibold text-nexora-700 underline underline-offset-2 hover:text-nexora-800"
             >
-              Sales Proposal Agent
-            </Link>{" "}
-            — a proposal built from the business&apos;s own catalogue and
-            prices, with totals in the open and UC-10 approval before it
-            is sent. Day 6 added the{" "}
+              Proposal Agent
+            </Link>
+            , Day 6 added the{" "}
             <Link
               href="/marketing/campaigns/"
               className="font-semibold text-nexora-700 underline underline-offset-2 hover:text-nexora-800"
