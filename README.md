@@ -74,9 +74,23 @@ seeded demo data. No API keys, no backend, no real business data.
   per proposal; changes persist in `localStorage` per tenant.
   Workspaces without the Proposal agent on their plan see it as a
   preview.
+- **Sales Inbox Agent** (`/sales/inbox/`) — every customer conversation
+  in one unified inbox across the workspace's connected channels
+  (WhatsApp, Instagram, Messenger, Email), with a connected-channel
+  strip, search, and status/channel filters. Each conversation shows
+  the thread and how the agent read it: intent, confidence, the
+  signals in the message, priority with its reason, and a suggested
+  next step. The reply draft is editable, can be rewritten in a
+  Friendly, Formal or Short tone, and runs checks (personal, fits the
+  channel, no promises it cannot keep, channel connected, UC-10)
+  before it is sent for approval. You can also simulate an incoming
+  message and watch the agent classify it and draft the reply.
+  Drafts, statuses and simulated messages persist in `localStorage`
+  per tenant; workspaces without the Inbox agent on their plan see it
+  as a preview.
 - **Platform shell** (the sidebar sections) — the full platform
   navigation: Dashboard (SuperAgent), Marketing (Lead, Content and Campaign live),
-  Sales (Proposal live, Inbox coming), Operations (Meeting/Knowledge), Approvals,
+  Sales (Proposal and Inbox live), Operations (Meeting/Knowledge), Approvals,
   Channels, Analytics and Settings. Sections fill in one per day;
   unfinished ones show a "coming in the playground" state.
 
