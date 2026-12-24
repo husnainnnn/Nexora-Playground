@@ -43,7 +43,7 @@ const NAV: NavGroup[] = [
   {
     heading: "Operations",
     items: [
-      { href: "/operations/meetings/", label: "Meeting Agent" },
+      { href: "/operations/meetings/", label: "Meeting Agent", live: true },
       { href: "/operations/knowledge/", label: "Knowledge Agent", live: true },
     ],
   },
