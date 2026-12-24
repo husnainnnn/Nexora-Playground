@@ -51,7 +51,7 @@ const DEPARTMENTS = [
     name: "Operations",
     agents: "Meeting · Knowledge",
     text: "Agents that summarise meetings and answer questions from your own documents, with sources cited.",
-    status: "Knowledge Agent live now",
+    status: "Both Operations Agents live",
   },
 ];
 
@@ -95,7 +95,16 @@ export default function HomePage() {
             </Link>
           </div>
           <p className="animate-fade-up mt-5 text-sm text-slate-600">
-            New on Day 8: the{" "}
+            New on Day 9: the{" "}
+            <Link
+              href="/operations/meetings/"
+              className="font-semibold text-nexora-700 underline underline-offset-2 hover:text-nexora-800"
+            >
+              Operations Meeting Agent
+            </Link>{" "}
+            — recordings and rough notes turned into a summary with
+            decisions and action items, shared only after UC-10 approval.
+            Day 8 added the{" "}
             <Link
               href="/sales/inbox/"
               className="font-semibold text-nexora-700 underline underline-offset-2 hover:text-nexora-800"
