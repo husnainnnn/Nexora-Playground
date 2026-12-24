@@ -88,9 +88,21 @@ seeded demo data. No API keys, no backend, no real business data.
   Drafts, statuses and simulated messages persist in `localStorage`
   per tenant; workspaces without the Inbox agent on their plan see it
   as a preview.
+- **Operations Meeting Agent** (`/operations/meetings/`) — recordings,
+  call transcripts and rough notes turned into a short summary with
+  key points, decisions, action items (owner and due day each) and the
+  questions left open, plus the transcript the agent read. Tick actions
+  off, edit the summary, copy the follow-up, or send it for UC-10
+  approval — nothing is shared until a human approves. Paste your own
+  notes and watch the reader classify each line in the open: "decided"
+  lines become decisions, "Name will … by Friday" becomes an action
+  item, questions stay open. An open-action-items list gathers what is
+  still outstanding across meetings. Changes persist in `localStorage`
+  per tenant; workspaces without the Meeting agent on their plan see it
+  as a preview.
 - **Platform shell** (the sidebar sections) — the full platform
   navigation: Dashboard (SuperAgent), Marketing (Lead, Content and Campaign live),
-  Sales (Proposal and Inbox live), Operations (Meeting/Knowledge), Approvals,
+  Sales (Proposal and Inbox live), Operations (Meeting and Knowledge live), Approvals,
   Channels, Analytics and Settings. Sections fill in one per day;
   unfinished ones show a "coming in the playground" state.
 
