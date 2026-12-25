@@ -1,4 +1,4 @@
-import KnowledgeChat from "@/components/KnowledgeChat";
+import KnowledgeAgent from "@/components/KnowledgeAgent";
 
 export const metadata = { title: "Operations — Knowledge Agent" };
 
@@ -10,12 +10,14 @@ export default function KnowledgePage() {
       </h1>
       <p className="mt-2 max-w-2xl text-sm leading-relaxed text-slate-600">
         The Knowledge Agent answers customer questions from the
-        business&apos;s own documents, with citations. In the full Nexora
-        platform this runs on retrieval over chunked documents; here it
-        runs on seeded demo documents in your browser. Try it below.
+        business&apos;s own documents, with citations. Documents are
+        split into 500-token chunks with 100 tokens of overlap, the
+        closest chunks are retrieved for each question, and anything the
+        documents do not cover is flagged for a human instead of guessed.
+        Browse the library, inspect the chunks, and ask away.
       </p>
       <div className="mt-6">
-        <KnowledgeChat />
+        <KnowledgeAgent />
       </div>
     </section>
   );
