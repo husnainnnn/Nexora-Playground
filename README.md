@@ -100,6 +100,19 @@ seeded demo data. No API keys, no backend, no real business data.
   still outstanding across meetings. Changes persist in `localStorage`
   per tenant; workspaces without the Meeting agent on their plan see it
   as a preview.
+- **Operations Knowledge Agent** (`/operations/knowledge/`) — the
+  document library behind the cited answers: per-workspace documents
+  (policies, pricing, guides, FAQ) split into 500-token chunks with
+  100 tokens of overlap, exactly as in the Nexora build, with a chunk
+  viewer that shades the overlap, document checks (indexed, fresh,
+  enough detail, no duplicate titles), and RAG stats (documents,
+  indexed chunks and tokens, average chunk size, questions answered
+  vs flagged). Ask a question and see the top-3 retrieved chunks with
+  their relevance and matched terms before the cited answer; below the
+  relevance floor the agent refuses to guess and flags the question
+  for a human. Pause a document to watch answers change, or paste your
+  own document and watch it chunk live before indexing. Changes
+  persist in `localStorage` per tenant.
 - **Platform shell** (the sidebar sections) — the full platform
   navigation: Dashboard (SuperAgent), Marketing (Lead, Content and Campaign live),
   Sales (Proposal and Inbox live), Operations (Meeting and Knowledge live), Approvals,
