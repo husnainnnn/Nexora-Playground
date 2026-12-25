@@ -95,7 +95,17 @@ export default function HomePage() {
             </Link>
           </div>
           <p className="animate-fade-up mt-5 text-sm text-slate-600">
-            New on Day 9: the{" "}
+            New on Day 10: the{" "}
+            <Link
+              href="/operations/knowledge/"
+              className="font-semibold text-nexora-700 underline underline-offset-2 hover:text-nexora-800"
+            >
+              Operations Knowledge Agent
+            </Link>{" "}
+            — the document library behind the answers, split into
+            500-token chunks with overlap, retrieved per question and
+            cited, with anything uncovered flagged for a human. Day 9
+            added the{" "}
             <Link
               href="/operations/meetings/"
               className="font-semibold text-nexora-700 underline underline-offset-2 hover:text-nexora-800"
