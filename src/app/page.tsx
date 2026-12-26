@@ -95,7 +95,16 @@ export default function HomePage() {
             </Link>
           </div>
           <p className="animate-fade-up mt-5 text-sm text-slate-600">
-            New on Day 10: the{" "}
+            New on Day 11: the{" "}
+            <Link
+              href="/approvals/"
+              className="font-semibold text-nexora-700 underline underline-offset-2 hover:text-nexora-800"
+            >
+              UC-10 approval queue
+            </Link>{" "}
+            — the human-in-the-loop gate every critical outbound action
+            waits at: read the exact draft, edit it, approve or reject it,
+            with every decision in an audit log. Day 10 added the{" "}
             <Link
               href="/operations/knowledge/"
               className="font-semibold text-nexora-700 underline underline-offset-2 hover:text-nexora-800"
