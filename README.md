@@ -113,9 +113,19 @@ seeded demo data. No API keys, no backend, no real business data.
   for a human. Pause a document to watch answers change, or paste your
   own document and watch it chunk live before indexing. Changes
   persist in `localStorage` per tenant.
+- **Approval queue — UC-10** (`/approvals/`) — the human-in-the-loop
+  gate: every critical outbound action an agent drafts (customer
+  replies, priced proposals, campaigns, shared follow-ups) waits here
+  with the exact text that would go out, why it needs a human, and the
+  checks the agent ran. Edit the draft and watch the checks re-run,
+  then approve or reject with a note; only an approval lets it out, and
+  every decision is written to an audit log. Filter by status or
+  department, or simulate a fresh agent request hitting the gate.
+  Decisions, edits and the audit log persist in `localStorage` per
+  tenant.
 - **Platform shell** (the sidebar sections) — the full platform
   navigation: Dashboard (SuperAgent), Marketing (Lead, Content and Campaign live),
-  Sales (Proposal and Inbox live), Operations (Meeting and Knowledge live), Approvals,
+  Sales (Proposal and Inbox live), Operations (Meeting and Knowledge live), Approvals (UC-10 live),
   Channels, Analytics and Settings. Sections fill in one per day;
   unfinished ones show a "coming in the playground" state.
 
