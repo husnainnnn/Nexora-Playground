@@ -95,7 +95,18 @@ export default function HomePage() {
             </Link>
           </div>
           <p className="animate-fade-up mt-5 text-sm text-slate-600">
-            New on Day 11: the{" "}
+            New on Day 12: the{" "}
+            <Link
+              href="/channels/"
+              className="font-semibold text-nexora-700 underline underline-offset-2 hover:text-nexora-800"
+            >
+              Channels hub
+            </Link>{" "}
+            — WhatsApp, Instagram, Messenger and Email connected per
+            workspace, with connect, pause and disconnect, and a simulator
+            that follows one customer message through the webhook,
+            SuperAgent routing, the agent draft and the UC-10 gate. Day 11
+            added the{" "}
             <Link
               href="/approvals/"
               className="font-semibold text-nexora-700 underline underline-offset-2 hover:text-nexora-800"
