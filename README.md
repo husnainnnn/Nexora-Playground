@@ -123,10 +123,22 @@ seeded demo data. No API keys, no backend, no real business data.
   department, or simulate a fresh agent request hitting the gate.
   Decisions, edits and the audit log persist in `localStorage` per
   tenant.
+- **Channels hub** (`/channels/`) — WhatsApp, Instagram, Messenger and
+  Email connected once per workspace: each card shows the business
+  identity on the channel, which agents use it, demo traffic, first
+  response time and health checks (webhook receiving, WhatsApp 24-hour
+  window, domain verification). Connect plays back the real setup steps
+  (verify, grant permissions, register the webhook, test message);
+  pause or disconnect and the hub says exactly what stops. A message
+  flow simulator follows one incoming customer message through the
+  webhook, SuperAgent routing, the micro-agent draft and the UC-10
+  approval gate — including where the flow stops when a channel is not
+  connected. Connection changes and the connection log persist in
+  `localStorage` per tenant.
 - **Platform shell** (the sidebar sections) — the full platform
   navigation: Dashboard (SuperAgent), Marketing (Lead, Content and Campaign live),
   Sales (Proposal and Inbox live), Operations (Meeting and Knowledge live), Approvals (UC-10 live),
-  Channels, Analytics and Settings. Sections fill in one per day;
+  Channels (live), Analytics and Settings. Sections fill in one per day;
   unfinished ones show a "coming in the playground" state.
 
 ## Run locally
