@@ -95,7 +95,16 @@ export default function HomePage() {
             </Link>
           </div>
           <p className="animate-fade-up mt-5 text-sm text-slate-600">
-            New on Day 12: the{" "}
+            New on Day 13:{" "}
+            <Link
+              href="/analytics/"
+              className="font-semibold text-nexora-700 underline underline-offset-2 hover:text-nexora-800"
+            >
+              Analytics
+            </Link>{" "}
+            — tasks routed per day, agent performance, what the UC-10
+            queue does to drafts, channel traffic and plan usage, per
+            workspace. Day 12 added the{" "}
             <Link
               href="/channels/"
               className="font-semibold text-nexora-700 underline underline-offset-2 hover:text-nexora-800"
