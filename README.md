@@ -135,10 +135,22 @@ seeded demo data. No API keys, no backend, no real business data.
   approval gate — including where the flow stops when a channel is not
   connected. Connection changes and the connection log persist in
   `localStorage` per tenant.
+- **Analytics** (`/analytics/`) — agent performance, usage and outcomes
+  per workspace: headline stats (tasks routed, staff time saved, drafts
+  sent to UC-10, median approval wait), a tasks-per-day bar chart and
+  department split over a 7 / 14 / 30-day range, a performance table for
+  all seven micro-agents (tasks, finished clean, median draft time,
+  approved-as-drafted rate, time saved, trend; agents outside the
+  workspace's plan show as not on plan), UC-10 outcomes (approved as
+  drafted / after edit / rejected / waiting, decisions by approver),
+  channel traffic in and out with first-response times, and usage
+  against the plan (tasks, seats, channels, knowledge chunks). The
+  chosen range and department filter persist in `localStorage` per
+  tenant; figures are seeded demo data per workspace.
 - **Platform shell** (the sidebar sections) — the full platform
   navigation: Dashboard (SuperAgent), Marketing (Lead, Content and Campaign live),
   Sales (Proposal and Inbox live), Operations (Meeting and Knowledge live), Approvals (UC-10 live),
-  Channels (live), Analytics and Settings. Sections fill in one per day;
+  Channels (live), Analytics (live) and Settings. Sections fill in one per day;
   unfinished ones show a "coming in the playground" state.
 
 ## Run locally
