@@ -147,11 +147,30 @@ seeded demo data. No API keys, no backend, no real business data.
   against the plan (tasks, seats, channels, knowledge chunks). The
   chosen range and department filter persist in `localStorage` per
   tenant; figures are seeded demo data per workspace.
+- **Settings, team and billing** (`/settings/`) — the control room for
+  one tenant: the business profile the agents introduce themselves with
+  (name, industry, timezone, currency, customer language, working
+  hours), the approval policy around UC-10 (reminder and escalation
+  timing, the discount size that needs the Owner — the UC-10 gate
+  itself can never be switched off), notification preferences, and
+  checks that run before anything saves. The team tab lists every
+  member with Husnain Sattar first, their role, department and UC-10
+  decisions, a permissions table for Owner / Admin / Member, invites
+  that hold a seat until accepted or revoked, and role changes with a
+  last-Owner guard. The billing tab compares the Starter, Growth and
+  Scale plans (seats, micro-agents, channels, monthly task allowance)
+  on monthly or annual pricing, blocks a downgrade the workspace has
+  outgrown and says why, and shows the billing email, payment method
+  and past invoices. What can be changed depends on Husnain's role in
+  the workspace — Owner at Cedar & Co., Admin at Bloom Dental, Member
+  (read-only) at Atlas Fitness. Settings can be exported as JSON or
+  reset to the seeded demo state, with a recent-activity log; changes
+  persist in `localStorage` per tenant and no payment is ever taken.
 - **Platform shell** (the sidebar sections) — the full platform
   navigation: Dashboard (SuperAgent), Marketing (Lead, Content and Campaign live),
   Sales (Proposal and Inbox live), Operations (Meeting and Knowledge live), Approvals (UC-10 live),
-  Channels (live), Analytics (live) and Settings. Sections fill in one per day;
-  unfinished ones show a "coming in the playground" state.
+  Channels (live), Analytics (live) and Settings (live). Every section
+  of the platform replica is now built; Day 15 is final polish.
 
 ## Run locally
 
