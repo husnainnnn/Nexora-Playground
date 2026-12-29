@@ -95,7 +95,18 @@ export default function HomePage() {
             </Link>
           </div>
           <p className="animate-fade-up mt-5 text-sm text-slate-600">
-            New on Day 13:{" "}
+            New on Day 14:{" "}
+            <Link
+              href="/settings/"
+              className="font-semibold text-nexora-700 underline underline-offset-2 hover:text-nexora-800"
+            >
+              Settings, team roles and billing
+            </Link>{" "}
+            — the workspace profile agents introduce the business with,
+            the UC-10 approval policy (the gate itself can never be
+            switched off), who is on the team and what Owner, Admin and
+            Member may each change, and the plan the workspace pays for.
+            Day 13 added{" "}
             <Link
               href="/analytics/"
               className="font-semibold text-nexora-700 underline underline-offset-2 hover:text-nexora-800"
