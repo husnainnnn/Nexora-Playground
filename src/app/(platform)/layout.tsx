@@ -53,7 +53,7 @@ const NAV: NavGroup[] = [
       { href: "/approvals/", label: "Approvals (UC-10)", live: true },
       { href: "/channels/", label: "Channels", live: true },
       { href: "/analytics/", label: "Analytics", live: true },
-      { href: "/settings/", label: "Settings" },
+      { href: "/settings/", label: "Settings", live: true },
     ],
   },
 ];
