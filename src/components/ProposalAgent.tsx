@@ -189,8 +189,13 @@ function ProposalBoard() {
 
   function saveProposal(status: ProposalStatus) {
     if (!canBuild) return;
+    const nextNumber =
+      state.added.reduce((max, item) => {
+        const match = item.id.match(/^proposal-mine-(\d+)$/);
+        return match ? Math.max(max, Number(match[1])) : max;
+      }, 0) + 1;
     const proposal: Proposal = {
-      id: `proposal-${Date.now()}`,
+      id: `proposal-mine-${nextNumber}`,
       ...draft,
       status,
       owner: user?.name ?? "Husnain Sattar",

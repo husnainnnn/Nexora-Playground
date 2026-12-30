@@ -51,6 +51,28 @@ export default function Shell({ children }: { children: React.ReactNode }) {
             micro-agent platform for businesses. Everything here runs on
             demo data in your browser; no real business data is used.
           </p>
+          <nav aria-label="Footer" className="mt-3 flex flex-wrap gap-x-4 gap-y-1">
+            <Link href="/dashboard/" className="font-medium text-slate-600 underline-offset-2 hover:text-nexora-800 hover:underline">
+              Platform
+            </Link>
+            <Link href="/approvals/" className="font-medium text-slate-600 underline-offset-2 hover:text-nexora-800 hover:underline">
+              Approvals (UC-10)
+            </Link>
+            <Link href="/knowledge-base/" className="font-medium text-slate-600 underline-offset-2 hover:text-nexora-800 hover:underline">
+              Knowledge Base
+            </Link>
+            <a
+              href="https://github.com/husnainnnn/Nexora-Playground"
+              className="font-medium text-slate-600 underline-offset-2 hover:text-nexora-800 hover:underline"
+            >
+              Source on GitHub
+            </a>
+          </nav>
+          <p className="mt-3">
+            Nexora is a final-year project at FAST NUCES, Chiniot-Faisalabad
+            Campus, by Husnain Sattar, Rana Umer Hassan and Abdul Moeed,
+            supervised by Dr Ch. Usman Ghous.
+          </p>
         </div>
       </footer>
     </div>
