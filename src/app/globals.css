@@ -69,3 +69,11 @@ body {
 .typing-dot:nth-child(3) {
   animation-delay: 0.3s;
 }
+
+/* Respect people who ask their device for less motion. */
+@media (prefers-reduced-motion: reduce) {
+  .animate-fade-up,
+  .typing-dot {
+    animation: none;
+  }
+}

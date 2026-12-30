@@ -21,21 +21,30 @@ export const metadata: Metadata = {
     template: "%s · Nexora Agent Playground",
   },
   description:
-    "Try Nexora's AI micro-agents for businesses in a public demo: ask the Knowledge Base agent questions and see answers with sources. Demo data only.",
-  keywords: ["Nexora", "AI agents", "micro-agents", "business automation", "knowledge base"],
+    "A public replica of Nexora, an AI micro-agent platform for businesses: SuperAgent routing, Marketing, Sales and Operations agents, and a human approval gate (UC-10) before anything goes out. Demo data only.",
+  keywords: ["Nexora", "AI agents", "micro-agents", "multi-tenant", "human in the loop", "business automation"],
   openGraph: {
     title: "Nexora Agent Playground",
     description:
-      "A public demo of Nexora, an AI micro-agent platform for businesses. Try the Knowledge Base agent with cited answers.",
+      "Seven micro-agents across Marketing, Sales and Operations, routed by a SuperAgent and gated by human approval. Try the full platform replica on demo data.",
     url: "https://husnainnnn.github.io/Nexora-Playground/",
     siteName: "Nexora Agent Playground",
     type: "website",
+    images: [
+      {
+        url: "logo.png",
+        width: 737,
+        height: 452,
+        alt: "NexoraAI — AI-driven business scaling",
+      },
+    ],
   },
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
     title: "Nexora Agent Playground",
     description:
-      "Try Nexora's AI micro-agents for businesses in a public demo, starting with the Knowledge Base agent.",
+      "Try the full Nexora platform replica: seven micro-agents, SuperAgent routing and human approval before anything goes out.",
+    images: ["logo.png"],
   },
 };
 

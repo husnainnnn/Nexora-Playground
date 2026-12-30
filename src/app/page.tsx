@@ -55,6 +55,47 @@ const DEPARTMENTS = [
   },
 ];
 
+const TOUR = [
+  {
+    heading: "Start here",
+    links: [
+      { href: "/dashboard/", name: "SuperAgent dashboard", text: "Type a request and watch it routed to the right micro-agent." },
+      { href: "/knowledge-base/", name: "Knowledge Base demo", text: "Ask about a demo business and get answers with sources cited." },
+    ],
+  },
+  {
+    heading: "Marketing",
+    links: [
+      { href: "/marketing/leads/", name: "Lead Agent", text: "Enquiries scored and ranked, with every point explained." },
+      { href: "/marketing/content/", name: "Content Agent", text: "Posts drafted in the saved brand voice, checked live." },
+      { href: "/marketing/campaigns/", name: "Campaign Agent", text: "A goal turned into a day-by-day channel plan." },
+    ],
+  },
+  {
+    heading: "Sales",
+    links: [
+      { href: "/sales/proposals/", name: "Proposal Agent", text: "Priced proposals built from the workspace catalogue." },
+      { href: "/sales/inbox/", name: "Inbox Agent", text: "Every channel in one inbox, replies drafted for approval." },
+    ],
+  },
+  {
+    heading: "Operations",
+    links: [
+      { href: "/operations/meetings/", name: "Meeting Agent", text: "Notes and transcripts turned into decisions and actions." },
+      { href: "/operations/knowledge/", name: "Knowledge Agent", text: "Documents chunked, retrieved and cited — or flagged." },
+    ],
+  },
+  {
+    heading: "The platform around them",
+    links: [
+      { href: "/approvals/", name: "Approvals (UC-10)", text: "The human gate every critical outbound action waits at." },
+      { href: "/channels/", name: "Channels", text: "WhatsApp, Instagram, Messenger and Email, connected once." },
+      { href: "/analytics/", name: "Analytics", text: "Agent performance, UC-10 outcomes and plan usage." },
+      { href: "/settings/", name: "Settings", text: "Workspace profile, team roles and billing." },
+    ],
+  },
+];
+
 export default function HomePage() {
   return (
     <div>
@@ -77,8 +118,9 @@ export default function HomePage() {
             orchestrates specialised micro-agents for Marketing, Sales and
             Operations — and a human approves every critical action before
             it goes out. This playground is a public replica of the
-            platform, built day by day. Start with the live Knowledge Base
-            demo.
+            platform — every section of it, from the SuperAgent dashboard
+            to settings and billing. Pick a workspace, try an agent, and
+            watch nothing leave without a human saying yes.
           </p>
           <div className="animate-fade-up mt-8 flex flex-wrap items-center justify-center gap-3">
             <Link
@@ -95,110 +137,17 @@ export default function HomePage() {
             </Link>
           </div>
           <p className="animate-fade-up mt-5 text-sm text-slate-600">
-            New on Day 14:{" "}
-            <Link
-              href="/settings/"
-              className="font-semibold text-nexora-700 underline underline-offset-2 hover:text-nexora-800"
-            >
-              Settings, team roles and billing
-            </Link>{" "}
-            — the workspace profile agents introduce the business with,
-            the UC-10 approval policy (the gate itself can never be
-            switched off), who is on the team and what Owner, Admin and
-            Member may each change, and the plan the workspace pays for.
-            Day 13 added{" "}
-            <Link
-              href="/analytics/"
-              className="font-semibold text-nexora-700 underline underline-offset-2 hover:text-nexora-800"
-            >
-              Analytics
-            </Link>{" "}
-            — tasks routed per day, agent performance, what the UC-10
-            queue does to drafts, channel traffic and plan usage, per
-            workspace. Day 12 added the{" "}
-            <Link
-              href="/channels/"
-              className="font-semibold text-nexora-700 underline underline-offset-2 hover:text-nexora-800"
-            >
-              Channels hub
-            </Link>{" "}
-            — WhatsApp, Instagram, Messenger and Email connected per
-            workspace, with connect, pause and disconnect, and a simulator
-            that follows one customer message through the webhook,
-            SuperAgent routing, the agent draft and the UC-10 gate. Day 11
-            added the{" "}
+            The replica is complete: seven micro-agents across Marketing,
+            Sales and Operations, the UC-10 approval queue, channels,
+            analytics and settings — built one feature a day over fifteen
+            days, on demo data only. New here? Start with the{" "}
             <Link
               href="/approvals/"
               className="font-semibold text-nexora-700 underline underline-offset-2 hover:text-nexora-800"
             >
-              UC-10 approval queue
-            </Link>{" "}
-            — the human-in-the-loop gate every critical outbound action
-            waits at: read the exact draft, edit it, approve or reject it,
-            with every decision in an audit log. Day 10 added the{" "}
-            <Link
-              href="/operations/knowledge/"
-              className="font-semibold text-nexora-700 underline underline-offset-2 hover:text-nexora-800"
-            >
-              Operations Knowledge Agent
-            </Link>{" "}
-            — the document library behind the answers, split into
-            500-token chunks with overlap, retrieved per question and
-            cited, with anything uncovered flagged for a human. Day 9
-            added the{" "}
-            <Link
-              href="/operations/meetings/"
-              className="font-semibold text-nexora-700 underline underline-offset-2 hover:text-nexora-800"
-            >
-              Operations Meeting Agent
-            </Link>{" "}
-            — recordings and rough notes turned into a summary with
-            decisions and action items, shared only after UC-10 approval.
-            Day 8 added the{" "}
-            <Link
-              href="/sales/inbox/"
-              className="font-semibold text-nexora-700 underline underline-offset-2 hover:text-nexora-800"
-            >
-              Sales Inbox Agent
-            </Link>{" "}
-            — WhatsApp, Instagram, Messenger and Email in one unified
-            inbox, every message read for intent and priority, with a
-            reply draft waiting for UC-10 approval. Day 7 added the{" "}
-            <Link
-              href="/sales/proposals/"
-              className="font-semibold text-nexora-700 underline underline-offset-2 hover:text-nexora-800"
-            >
-              Proposal Agent
+              approval queue
             </Link>
-            , Day 6 added the{" "}
-            <Link
-              href="/marketing/campaigns/"
-              className="font-semibold text-nexora-700 underline underline-offset-2 hover:text-nexora-800"
-            >
-              Campaign Agent
-            </Link>
-            , Day 5 added the{" "}
-            <Link
-              href="/marketing/content/"
-              className="font-semibold text-nexora-700 underline underline-offset-2 hover:text-nexora-800"
-            >
-              Content Agent
-            </Link>
-            , Day 4 added the{" "}
-            <Link
-              href="/marketing/leads/"
-              className="font-semibold text-nexora-700 underline underline-offset-2 hover:text-nexora-800"
-            >
-              Lead Agent
-            </Link>
-            , and Day 3 added the{" "}
-            <Link
-              href="/dashboard/"
-              className="font-semibold text-nexora-700 underline underline-offset-2 hover:text-nexora-800"
-            >
-              SuperAgent dashboard
-            </Link>
-            , and Day 2 added demo sign-in and tenant workspace switching.
+            , it is the idea the whole platform hangs on.
           </p>
         </div>
       </section>
@@ -209,8 +158,9 @@ export default function HomePage() {
           Three departments, one SuperAgent
         </h2>
         <p className="mt-2 max-w-2xl text-sm leading-relaxed text-slate-600">
-          Every department gets its own micro-agents. The playground fills
-          them in one section at a time over the coming days.
+          Every department gets its own micro-agents, and every one of
+          them is live in this replica. Switch workspaces in the sidebar
+          to see how the plan each business is on changes what its agents can do.
         </p>
         <div className="mt-6 grid gap-4 sm:grid-cols-3">
           {DEPARTMENTS.map((dept) => (
@@ -234,6 +184,44 @@ export default function HomePage() {
                 {dept.status}
               </p>
             </article>
+          ))}
+        </div>
+      </section>
+
+
+      {/* Tour */}
+      <section className="mx-auto w-full max-w-5xl px-4 pb-12 sm:px-6">
+        <h2 className="text-xl font-bold tracking-tight text-nexora-900">
+          Take the tour
+        </h2>
+        <p className="mt-2 max-w-2xl text-sm leading-relaxed text-slate-600">
+          Thirteen sections, all running in your browser on seeded demo
+          data. Anything you change is kept on this device, per workspace.
+        </p>
+        <div className="mt-6 space-y-6">
+          {TOUR.map((group) => (
+            <div key={group.heading}>
+              <h3 className="text-xs font-semibold tracking-wide text-nexora-teal uppercase">
+                {group.heading}
+              </h3>
+              <ul className="mt-2 grid gap-3 sm:grid-cols-2">
+                {group.links.map((link) => (
+                  <li key={link.href}>
+                    <Link
+                      href={link.href}
+                      className="block h-full rounded-xl border border-slate-200 bg-white p-4 shadow-sm transition-colors hover:border-nexora-300 hover:bg-nexora-50"
+                    >
+                      <span className="text-sm font-semibold text-nexora-900">
+                        {link.name}
+                      </span>
+                      <span className="mt-1 block text-sm leading-relaxed text-slate-600">
+                        {link.text}
+                      </span>
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
           ))}
         </div>
       </section>
