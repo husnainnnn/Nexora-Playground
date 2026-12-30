@@ -9,6 +9,13 @@ before it goes out (UC-10).
 This playground is a front-end demo: everything runs in the browser on
 seeded demo data. No API keys, no backend, no real business data.
 
+**Live:** https://husnainnnn.github.io/Nexora-Playground/
+
+Built one feature a day over fifteen days (16–30 Dec 2026), the replica
+is now complete: every section below is live. A good first tour is the
+SuperAgent dashboard, one agent from each department, then the UC-10
+approval queue — the human gate the whole platform hangs on.
+
 ## What's live
 
 - **Landing page** — what Nexora is, the three departments, and how the
@@ -167,10 +174,11 @@ seeded demo data. No API keys, no backend, no real business data.
   reset to the seeded demo state, with a recent-activity log; changes
   persist in `localStorage` per tenant and no payment is ever taken.
 - **Platform shell** (the sidebar sections) — the full platform
-  navigation: Dashboard (SuperAgent), Marketing (Lead, Content and Campaign live),
-  Sales (Proposal and Inbox live), Operations (Meeting and Knowledge live), Approvals (UC-10 live),
-  Channels (live), Analytics (live) and Settings (live). Every section
-  of the platform replica is now built; Day 15 is final polish.
+  navigation: Dashboard (SuperAgent), Marketing (Lead, Content and
+  Campaign), Sales (Proposal and Inbox), Operations (Meeting and
+  Knowledge), Approvals (UC-10), Channels, Analytics and Settings.
+  Every section of the platform replica is built and live; the
+  homepage links to all of them in one tour list.
 
 ## Run locally
 
